@@ -1,0 +1,474 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Менторство по фронтенду: живое обучение с личным ментором, регулярные встречи, практика с первого дня. Проекты, портфолио и процессы как в коммерческой разработке."
+    />
+    <title>Менторство по фронтенду — делайте проекты, а не только смотрите</title>
+    <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Перейти к содержанию</a>
+
+    <header class="header" data-elevate-on-scroll>
+      <div class="container header__inner">
+        <a class="brand" href="#top" aria-label="На главную">
+          <span class="brand__mark" aria-hidden="true">⌁</span>
+          <span class="brand__text">Frontend Mentoring</span>
+        </a>
+
+        <nav class="nav" aria-label="Навигация">
+          <button class="nav__toggle" type="button" data-nav-toggle aria-expanded="false" aria-controls="navMenu">
+            <span class="sr-only">Открыть меню</span>
+            <span class="nav__toggleBars" aria-hidden="true"></span>
+          </button>
+
+          <div class="nav__menu" id="navMenu" data-nav-menu>
+            <a class="nav__link" href="#benefits">Почему так</a>
+            <a class="nav__link" href="#audience">Для кого</a>
+            <a class="nav__link" href="#outcomes">Результат</a>
+            <a class="nav__link" href="#process">Формат</a>
+            <a class="nav__link" href="#pricing">Записаться</a>
+          </div>
+        </nav>
+
+        <div class="header__cta">
+          <a class="button button--ghost" href="#pricing">Программа и цены</a>
+          <a class="button button--primary" href="#apply" data-scroll>Оставить заявку</a>
+        </div>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="hero" id="top">
+        <div class="container hero__inner">
+          <div class="hero__content">
+            <div class="pill" aria-label="Формат обучения">
+              <span class="pill__dot" aria-hidden="true"></span>
+              Онлайн · живые встречи · практика с первого дня
+            </div>
+
+            <h1 class="hero__title">
+              🌐 Создавайте сайты и веб‑приложения — <span class="accent">не только смотрите чужие</span>
+            </h1>
+
+            <p class="hero__lead">
+              Хотите не просто «уметь программировать», а реально делать проекты и понимать, как устроена веб‑разработка?
+              Онлайн‑курс — живое обучение с ментором, обратной связью и практикой с первого дня.
+            </p>
+
+            <div class="hero__actions">
+              <a class="button button--primary button--lg" href="#apply" data-scroll>Хочу на менторство</a>
+              <a class="button button--ghost button--lg" href="#benefits" data-scroll>Посмотреть формат</a>
+            </div>
+
+            <dl class="stats" aria-label="Ключевые характеристики">
+              <div class="stats__item">
+                <dt class="stats__value">1:1</dt>
+                <dd class="stats__label">или мини‑группа</dd>
+              </div>
+              <div class="stats__item">
+                <dt class="stats__value">Практика</dt>
+                <dd class="stats__label">с первого дня</dd>
+              </div>
+              <div class="stats__item">
+                <dt class="stats__value">Портфолио</dt>
+                <dd class="stats__label">проекты под релиз</dd>
+              </div>
+            </dl>
+          </div>
+
+          <div class="hero__card" aria-label="Карточка курса">
+            <div class="card">
+              <div class="card__top">
+                <h2 class="card__title">Фронтенд с ментором</h2>
+                <p class="card__subtitle">Системно, практично, как в команде</p>
+              </div>
+
+              <ul class="checklist">
+                <li class="checklist__item">Разбор задач и кода на живых созвонах</li>
+                <li class="checklist__item">План обучения под ваш уровень и цель</li>
+                <li class="checklist__item">Проверка PR, фидбек и улучшения</li>
+                <li class="checklist__item">Опыт процессов: бэклог, спринты, ретро</li>
+              </ul>
+
+              <div class="card__bottom">
+                <a class="button button--primary button--full" href="#apply" data-scroll>Оставить заявку</a>
+                <p class="tiny">
+                  Ответ в течение 24 часов. Можно начать с короткой диагностической встречи.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="hero__bg" aria-hidden="true"></div>
+      </section>
+
+      <section class="section" id="benefits">
+        <div class="container">
+          <div class="section__head">
+            <h2 class="h2">❔ Почему онлайн и с ментором</h2>
+            <p class="muted">
+              Не «записи на вечера», а живой формат, где вас ведут до результата.
+            </p>
+          </div>
+
+          <div class="grid3">
+            <article class="feature">
+              <h3 class="h3">🟢 Личный ментор</h3>
+              <p>
+                Не запись и не чат‑бот. Опыт индустрии, объяснения и помощь в сложных местах — по вашим задачам.
+              </p>
+            </article>
+            <article class="feature">
+              <h3 class="h3">🟢 Регулярные встречи</h3>
+              <p>
+                Дисциплина и ритм. Легче не бросить и довести до результата, когда есть понятный план и контрольные точки.
+              </p>
+            </article>
+            <article class="feature">
+              <h3 class="h3">🟢 Живое общение</h3>
+              <p>
+                Вопросы «здесь и сейчас», разбор кода, реальные кейсы и работа над карьерой: резюме, портфолио, собеседования.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--alt" id="audience">
+        <div class="container">
+          <div class="section__head">
+            <h2 class="h2">🎯 Для кого этот курс</h2>
+            <p class="muted">Формат подойдёт, если вы хотите системности и практики.</p>
+          </div>
+
+          <div class="grid2">
+            <article class="tile">
+              <h3 class="h3">Новичкам</h3>
+              <p>Которые хотят войти во фронтенд с нуля и не запутаться в хаосе технологий.</p>
+            </article>
+            <article class="tile">
+              <h3 class="h3">Тем, кто уже пробовал сам</h3>
+              <p>Но терялся в объёме информации, не понимал «что дальше» и как строить проекты.</p>
+            </article>
+            <article class="tile">
+              <h3 class="h3">Тем, кому нужна практика</h3>
+              <p>Не только теория, а портфолио и понимание «как в работе»: задачи, приоритеты, качество.</p>
+            </article>
+            <article class="tile">
+              <h3 class="h3">Тем, кто хочет сильнее</h3>
+              <p>Прокачать код‑культуру, разбираться в архитектуре фронта и увереннее проходить интервью.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="outcomes">
+        <div class="container">
+          <div class="section__head">
+            <h2 class="h2">✅ Что вы получите по итогам</h2>
+            <p class="muted">Результаты, которые можно показать и использовать.</p>
+          </div>
+
+          <div class="grid3">
+            <article class="feature feature--outline">
+              <h3 class="h3">🟢 Вёрстка и приложения</h3>
+              <p>Страницы и интерактивные веб‑приложения: компоненты, состояние, роутинг, формы, API.</p>
+            </article>
+            <article class="feature feature--outline">
+              <h3 class="h3">🟢 Инструменты и фреймворки</h3>
+              <p>То, что реально используют в проектах: Git, сборка, линтеры, тесты, деплой и окружения.</p>
+            </article>
+            <article class="feature feature--outline">
+              <h3 class="h3">🟢 Портфолио</h3>
+              <p>Реальные проекты и понимание, куда развиваться дальше во фронтенде — под вашу цель.</p>
+            </article>
+          </div>
+
+          <div class="callout">
+            <div class="callout__icon" aria-hidden="true">Agile</div>
+            <div class="callout__body">
+              <h3 class="h3">🟢 Обучение по Agile</h3>
+              <p>
+                Спринты, бэклог, планирование и ретро. К концу курса опыт как на реальном коммерческом проекте, а не на учебном:
+                те же процессы, форматы задач и взаимодействие с ментором в роли тимлида.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--alt" id="process">
+        <div class="container">
+          <div class="section__head">
+            <h2 class="h2">Как проходит обучение</h2>
+            <p class="muted">Сфокусировано на практике и качестве результата.</p>
+          </div>
+
+          <ol class="steps">
+            <li class="steps__item">
+              <div class="steps__num" aria-hidden="true">1</div>
+              <div class="steps__content">
+                <h3 class="h3">Диагностика</h3>
+                <p>Определяем цель, уровень и ограничения по времени. Фиксируем план и критерии прогресса.</p>
+              </div>
+            </li>
+            <li class="steps__item">
+              <div class="steps__num" aria-hidden="true">2</div>
+              <div class="steps__content">
+                <h3 class="h3">Практика и созвоны</h3>
+                <p>Регулярные встречи: разбор задач, ошибок, архитектуры и подходов. Домашка — проектная, не «упражнения ради упражнений».</p>
+              </div>
+            </li>
+            <li class="steps__item">
+              <div class="steps__num" aria-hidden="true">3</div>
+              <div class="steps__content">
+                <h3 class="h3">Код‑ревью и улучшения</h3>
+                <p>Фидбек по PR: читаемость, типизация, структура компонентов, перфоманс, UX, качество.</p>
+              </div>
+            </li>
+            <li class="steps__item">
+              <div class="steps__num" aria-hidden="true">4</div>
+              <div class="steps__content">
+                <h3 class="h3">Портфолио и карьера</h3>
+                <p>Упаковка проектов, резюме, ответы на вопросы, подготовка к собеседованиям и план развития.</p>
+              </div>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <section class="section" id="mentor">
+        <div class="container">
+          <div class="section__head">
+            <h2 class="h2">👨‍💻 Кто ведёт</h2>
+            <p class="muted">
+              Опытный ментор с многолетним опытом в коммерческой разработке. Только то, что используют в проектах и спрашивают на собеседованиях.
+            </p>
+          </div>
+
+          <div class="bio">
+            <div class="bio__card">
+              <img
+                class="avatarImg"
+                src="./avatar.jpg"
+                alt="Фото ментора"
+                width="62"
+                height="62"
+                loading="lazy"
+              />
+              <div class="bio__text">
+                <h3 class="h3">Ментор</h3>
+                <p class="muted">
+                  Помогаю выстроить системный путь во фронтенде: от первых проектов до уверенности в реальных задачах. Люблю понятный код,
+                  инженерные практики и работу «как в продуктовой команде».
+                </p>
+                <ul class="meta">
+                  <li class="meta__item">Фокус: проекты, качество, процессы</li>
+                  <li class="meta__item">Формат: 1:1 или мини‑группа</li>
+                  <li class="meta__item">Темп: под ваш график</li>
+                  <li class="meta__item">
+                    GitHub:
+                    <a href="https://github.com/ban4ello" target="_blank" rel="noreferrer">github.com/ban4ello</a>
+                  </li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="bio__aside">
+              <div class="quote">
+                <p class="quote__text">
+                  «Цель — не пройти курс, а научиться делать проекты и понимать, почему решения работают. Мы строим мышление разработчика, а не набор “трюков”.»
+                </p>
+                <p class="quote__author">— ваш ментор</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--alt" id="pricing">
+        <div class="container">
+          <div class="section__head">
+            <h2 class="h2">Варианты участия</h2>
+            <p class="muted">Выберите удобный формат — или оставьте заявку, и мы подберём вместе.</p>
+          </div>
+
+          <div class="pricing">
+            <article class="priceCard">
+              <h3 class="h3">Старт</h3>
+              <p class="priceCard__desc">Подойдёт, чтобы быстро навести порядок и запустить прогресс.</p>
+              <ul class="bullets">
+                <li>1 встреча в неделю</li>
+                <li>План обучения на 4 недели</li>
+                <li>Проверка домашних задач</li>
+              </ul>
+              <div class="priceCard__price">
+                <span class="price">1400 ₽ / час</span>
+              </div>
+              <a class="button button--ghost button--full" href="#apply" data-scroll>Узнать стоимость</a>
+            </article>
+
+            <article class="priceCard priceCard--highlight" aria-label="Рекомендуемый тариф">
+              <div class="badge">Рекомендуем</div>
+              <h3 class="h3">Проект</h3>
+              <p class="priceCard__desc">Делаем проект под портфолио с процессами как в команде.</p>
+              <ul class="bullets">
+                <li>1–2 встречи в неделю</li>
+                <li>Спринты, бэклог, ретро</li>
+                <li>Code review как на работе</li>
+                <li>Деплой и презентация результата</li>
+              </ul>
+              <div class="priceCard__price">
+                <span class="price">15 000 ₽ / мес</span>
+              </div>
+              <a class="button button--primary button--full" href="#apply" data-scroll>Оставить заявку</a>
+            </article>
+
+            <article class="priceCard">
+              <h3 class="h3">Интенсив</h3>
+              <p class="priceCard__desc">Если нужно быстрее: больше встреч и плотнее контроль.</p>
+              <ul class="bullets">
+                <li>2–3 встречи в неделю</li>
+                <li>Ежедневные check‑in</li>
+                <li>Фокус на сильные стороны и пробелы</li>
+              </ul>
+              <a class="button button--ghost button--full" href="#apply" data-scroll>Попросить консультацию</a>
+            </article>
+          </div>
+
+        </div>
+      </section>
+
+      <section class="section" id="faq">
+        <div class="container">
+          <div class="section__head">
+            <h2 class="h2">FAQ</h2>
+            <p class="muted">Коротко о частых вопросах.</p>
+          </div>
+
+          <div class="faq">
+            <details class="faq__item">
+              <summary class="faq__q">Сколько времени нужно в неделю?</summary>
+              <div class="faq__a">
+                <p>Зависит от цели и темпа. В среднем: 2–6 часов самостоятельной работы + созвон(ы). План адаптируем под ваш график.</p>
+              </div>
+            </details>
+            <details class="faq__item">
+              <summary class="faq__q">Что если я совсем новичок?</summary>
+              <div class="faq__a">
+                <p>Это нормально. Начнём с основы и быстро перейдём к проектной практике, чтобы вы видели смысл каждого шага.</p>
+              </div>
+            </details>
+            <details class="faq__item">
+              <summary class="faq__q">Какие технологии будем использовать?</summary>
+              <div class="faq__a">
+                <p>
+                  Подбираем под цели. Обычно: HTML/CSS, JavaScript, Git, сборка (Vite), один из фреймворков (React/Vue) и работа с API.
+                </p>
+              </div>
+            </details>
+            <details class="faq__item">
+              <summary class="faq__q">Можно ли с вашим материалом делать свой лендинг/портфолио?</summary>
+              <div class="faq__a">
+                <p>Да. По итогам у вас будут проекты, которые можно показать: репозиторий, демо и описание решений.</p>
+              </div>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--alt" id="apply">
+        <div class="container">
+          <div class="apply">
+            <div class="apply__left">
+              <h2 class="h2">Готовы начать?</h2>
+              <p class="muted">
+                Оставьте заявку — я уточню цель и предложу формат. Если хотите, начнём с короткой диагностики.
+              </p>
+
+              <div class="apply__chips" aria-label="Что можно указать">
+                <span class="chip">уровень</span>
+                <span class="chip">цель</span>
+                <span class="chip">график</span>
+                <span class="chip">что уже пробовали</span>
+              </div>
+            </div>
+
+            <form class="form" data-lead-form>
+              <label class="field">
+                <span class="field__label">Имя</span>
+                <input class="field__input" name="name" autocomplete="name" placeholder="Например, Анна" required />
+              </label>
+
+              <label class="field">
+                <span class="field__label">Контакт (Telegram / email)</span>
+                <input
+                  class="field__input"
+                  name="contact"
+                  autocomplete="email"
+                  placeholder="@username или mail@example.com"
+                  required
+                />
+              </label>
+
+              <label class="field">
+                <span class="field__label">Цель</span>
+                <select class="field__input" name="goal">
+                  <option value="С нуля во фронтенд">С нуля во фронтенд</option>
+                  <option value="Сделать портфолио-проект">Сделать портфолио‑проект</option>
+                  <option value="Подготовиться к собеседованиям">Подготовиться к собеседованиям</option>
+                  <option value="Улучшить качество и архитектуру">Улучшить качество и архитектуру</option>
+                  <option value="Другое">Другое</option>
+                </select>
+              </label>
+
+              <label class="field">
+                <span class="field__label">Комментарий (необязательно)</span>
+                <textarea class="field__input field__input--area" name="message" rows="4" placeholder="Опишите ваш текущий уровень и что хотите получить"></textarea>
+              </label>
+
+              <button class="button button--primary button--full" type="submit">Отправить заявку</button>
+              <p class="tiny muted">
+                Нажимая «Отправить», вы откроете письмо в почтовом клиенте
+              </p>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer__inner">
+        <div class="footer__left">
+          <div class="brand brand--footer">
+            <span class="brand__mark" aria-hidden="true">⌁</span>
+            <span class="brand__text">Frontend Mentoring</span>
+          </div>
+          <p class="tiny muted">
+            © <span data-year></span> Менторство по фронтенду. Все права защищены.
+          </p>
+        </div>
+
+        <div class="footer__right">
+          <a class="footer__link" href="#benefits" data-scroll>Формат</a>
+          <a class="footer__link" href="#faq" data-scroll>FAQ</a>
+          <a class="footer__link" href="#apply" data-scroll>Заявка</a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="./script.js" defer></script>
+  </body>
+</html>
